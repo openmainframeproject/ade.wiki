@@ -21,13 +21,13 @@ More details about ADE are available in Github pages<a href="http://openmainfram
 
 - [Where information extracted by ADE is stored](https://github.com/openmainframeproject/ade/wiki/Anomaly-Detection-Engine-for-Linux-Logs-%28ADE%29-Home)
 - [How ADE organize information for analysis](https://github.com/openmainframeproject/ade/wiki/Anomaly-Detection-Engine-for-Linux-Logs-%28ADE%29-Home)
-- How does ADE find unusual messages within an interval ![underconstuction](https://images/Enobres.png)
+- How does ADE find unusual messages within an interval ![underconstuction](https://github.com/openmainframeproject/ade/wiki/images/Enobres.png)
 - How does ADE find unusual intervals
-- Why does ADE use a one hour&nbsp;interval length, but provide ten minute time slices
+- Why does ADE use a one hour interval length, but provide ten minute time slices
 
 ## Hints and Tips
 
-- [Examples of how to update style sheets to improve the visualization of ADE output](https://github.com/openmainframeproject/ade/wiki/Anomaly-Detection-Engine-for-Linux-Logs-%28ADE%29-Home)
+- [Examples of how to update style sheets to improve the visualization of ADE output](https://github.com/openmainframeproject/ade/wiki/Hints-on-how-to-update-XSLT)
 - How to look at information stored in JDBC compliant database
 
 _Made contain links to external web pages that are not maintained by ADE_
