@@ -21,7 +21,7 @@ More details about ADE are available in Github pages<a href="http://openmainfram
 ## Frequently Asked Questions
 
 - [Where information extracted by ADE is stored](https://github.com/openmainframeproject/ade/wiki/Where-ADE-stores-information) 
-- [How ADE organize information for analysis](https://github.com/openmainframeproject/ade/wiki/Anomaly-Detection-Engine-for-Linux-Logs-%28ADE%29-Home) ![underconstuction](https://github.com/openmainframeproject/ade/wiki/images/Enobres.png)
+- [How ADE organize information for analysis](https://github.com/openmainframeproject/ade/wiki/How-does-ADE-organize-information) 
 - How does ADE find unusual messages within an interval ![underconstuction](https://github.com/openmainframeproject/ade/wiki/images/Enobres.png)
 - How does ADE find unusual intervals ![underconstuction](https://github.com/openmainframeproject/ade/wiki/images/Enobres.png)
 - Why does ADE use a one hour interval length, but provide ten minute time slices ![underconstuction](https://github.com/openmainframeproject/ade/wiki/images/Enobres.png)
