@@ -1,1 +1,33 @@
-Welcome to the ade wiki!
+# Anomaly Detection Engine for Linux Logs (ADE)
+
+ADE can process a large numbers of logs from a large number of Linux systems to
+create a compact summary of those logs. The summary identifies and
+consolicates similar text strings into a single message and assigns it
+a key (message id). &nbsp;The summary determines if &nbsp;the
+message id are being issued when expected, are being issued at the expected
+rate during a timeslice, and how often during the day are the message
+or a similar message (same message id) issued.<br>
+
+You can use those results to examine 
+
+- A set of logs to find anomalies which may be
+helpful when attempting to find
+the root cause of a problem or incident
+- The currently generated logs to find anomalies which may be
+helpful when attempting to find the cause of an on-going problem or incident
+
+More details about ADE are available in Github pages<a href="http://openmainframeproject.github.io/ade/" target="_blank"> http://openmainframeproject.github.io/ade/ </a>.<br>
+## Frequently Asked Questions
+
+- [Where information extracted by ADE is stored](https://github.com/openmainframeproject/ade/wiki/Anomaly-Detection-Engine-for-Linux-Logs-%28ADE%29-Home)
+- [How ADE organize information for analysis](https://github.com/openmainframeproject/ade/wiki/Anomaly-Detection-Engine-for-Linux-Logs-%28ADE%29-Home)
+- How does ADE find unusual messages within an interval ![underconstuction](https://images/Enobres.png)
+- How does ADE find unusual intervals
+- Why does ADE use a one hour&nbsp;interval length, but provide ten minute time slices
+
+## Hints and Tips
+
+- [Examples of how to update style sheets to improve the visualization of ADE output](https://github.com/openmainframeproject/ade/wiki/Anomaly-Detection-Engine-for-Linux-Logs-%28ADE%29-Home)
+- How to look at information stored in JDBC compliant database
+
+_Made contain links to external web pages that are not maintained by ADE_
