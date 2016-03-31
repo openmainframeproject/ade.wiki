@@ -2,10 +2,10 @@
 
 ADE can process a large numbers of logs from a large number of Linux systems to
 create a compact summary of those logs. The summary identifies and
-consolicates similar text strings into a single message and assigns it
+consolidates similar text strings into a single message and assigns it
 a key (message id). &nbsp;The summary determines if &nbsp;the
 message id are being issued when expected, are being issued at the expected
-rate during a timeslice, and how often during the day are the message
+rate during a time slice, and how often during the day are the message
 or a similar message (same message id) issued.<br>
 
 You can use those results to examine 
@@ -29,6 +29,7 @@ More details about ADE are available in Github pages<a href="http://openmainfram
 ## Hints and Tips
 
 - [Examples of how to update style sheets to improve the visualization of ADE output](https://github.com/openmainframeproject/ade/wiki/Hints-on-how-to-update-XSLT)
+- How to make a contribution to ADE ![underconstuction](https://github.com/openmainframeproject/ade/wiki/images/Enobres.png)
 - How to look at information stored in JDBC compliant database ![underconstuction](https://github.com/openmainframeproject/ade/wiki/images/Enobres.png)
 
 _Made contain links to external web pages that are not maintained by ADE_
