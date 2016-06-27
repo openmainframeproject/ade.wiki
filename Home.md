@@ -29,8 +29,8 @@ More details about ADE are available in Github pages<a href="http://openmainfram
 ## Hints and Tips
 
 - [Examples of how to update style sheets to improve the visualization of ADE output](https://github.com/openmainframeproject/ade/wiki/Hints-on-how-to-update-XSLT)
-- [How to make a contribution to ADE](https://github.com/openmainframeproject/ade/wiki/How-to-contribute-to-ADE)
+- [Examining ADE data using R to understand the behavior of your systems](https://github.com/openmainframeproject/ade/wiki/Examine-ADE-output-using-R)
+- [How to make a contribution to ADE](https://github.com/openmainframeproject/ade/wiki/How-to-make-a-contribution-to-ADE)
 - How to look at information stored in JDBC compliant database ![underconstuction](https://github.com/openmainframeproject/ade/wiki/images/Enobres.png)
-- Example of setup.props file to access a MariaDB(tm) ![underconstuction](https://github.com/openmainframeproject/ade/wiki/images/Enobres.png)
 
 _Made contain links to external web pages that are not maintained by ADE_
