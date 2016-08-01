@@ -23,7 +23,7 @@ More details about ADE are available in Github pages<a href="http://openmainfram
 - [Where information extracted by ADE is stored](https://github.com/openmainframeproject/ade/wiki/Where-ADE-stores-information) 
 - [How ADE organize information for analysis](https://github.com/openmainframeproject/ade/wiki/How-does-ADE-organize-information) 
 - [How does ADE find unusual messages within an interval](https://github.com/openmainframeproject/ade/wiki/How-does-ADE-find-unusual-messages-within-an-interval)
-- How does ADE find unusual intervals ![underconstuction](https://github.com/openmainframeproject/ade/wiki/How-does-ADE-find-unusual-intervals)
+- [How does ADE find unusual intervals](https://github.com/openmainframeproject/ade/wiki/How-does-ADE-find-unusual-intervals)
 - Why does ADE use a one hour interval length, but provide ten minute time slices ![underconstuction](https://github.com/openmainframeproject/ade/wiki/images/Enobres.png)
 
 ## Hints and Tips
