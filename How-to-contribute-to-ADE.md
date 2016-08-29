@@ -20,7 +20,6 @@ To contribute to ADE do the following
     - invoke `mvn clean package` which will build the new code and invoke the appropriate Junit test
     - install the resulting package following instructions in 
     - run regression test [analysis_comp_test.sh](https://github.com/openmainframeproject/ade/blob/master/ade-assembly/src/main/test/analysis_comp_test.sh) 
-    - (currently an open issue against the xml comparator causing a rc 99)	
 - push the updates to you branch
 - issue pull request with a description of the change for the branch you created
 
