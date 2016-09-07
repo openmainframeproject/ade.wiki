@@ -18,6 +18,10 @@ helpful when attempting to find the cause of an on-going problem or incident
 
 More details about ADE are available in Github pages<a href="http://openmainframeproject.github.io/ade/" target="_blank"> http://openmainframeproject.github.io/ade/ </a>.
 
+## Core Infrastructure Initiative Self Assessment
+
+- [Core Infrastructure Self Assessment](https://github.com/openmainframeproject/ade/wiki/Self_Assesment_CII)
+
 ## Frequently Asked Questions
 
 - [Where information extracted by ADE is stored](https://github.com/openmainframeproject/ade/wiki/Where-ADE-stores-information) 
