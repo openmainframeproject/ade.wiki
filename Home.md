@@ -8,7 +8,7 @@ message id are being issued when expected, are being issued at the expected
 rate during a time slice, and how often during the day are the message
 or a similar message (same message id) issued.<br>
 
-You can use those results to examine 
+You can use those results to examine
 
 - A set of logs to find anomalies which may be
 helpful when attempting to find
@@ -24,8 +24,8 @@ More details about ADE are available in Github pages<a href="http://openmainfram
 
 ## Frequently Asked Questions
 
-- [Where information extracted by ADE is stored](https://github.com/openmainframeproject/ade/wiki/Where-ADE-stores-information) 
-- [How ADE organize information for analysis](https://github.com/openmainframeproject/ade/wiki/How-does-ADE-organize-information) 
+- [Where information extracted by ADE is stored](https://github.com/openmainframeproject/ade/wiki/Where-ADE-stores-information)
+- [How ADE organize information for analysis](https://github.com/openmainframeproject/ade/wiki/How-does-ADE-organize-information)
 - [How does ADE find unusual messages within an interval](https://github.com/openmainframeproject/ade/wiki/How-does-ADE-find-unusual-messages-within-an-interval)
 - [How does ADE find unusual intervals](https://github.com/openmainframeproject/ade/wiki/How-does-ADE-find-unusual-intervals)
 - Why does ADE use a one hour interval length, but provide ten minute time slices ![underconstuction](https://github.com/openmainframeproject/ade/wiki/images/Enobres.png)
@@ -36,5 +36,9 @@ More details about ADE are available in Github pages<a href="http://openmainfram
 - [Examining ADE data using R to understand the behavior of your systems](https://github.com/openmainframeproject/ade/wiki/Examine-ADE-output-using-R)
 - [How to make a contribution to ADE](https://github.com/openmainframeproject/ade/wiki/How-to-contribute-to-ADE)
 - How to look at information stored in JDBC compliant database ![underconstuction](https://github.com/openmainframeproject/ade/wiki/images/Enobres.png)
+
+## Other resources
+
+- [Presentation by James Caffrey at Marist ECC 2016 conference](ADE - finding the unusual in logs.ppt)
 
 _Made contain links to external web pages that are not maintained by ADE_
