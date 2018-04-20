@@ -39,6 +39,6 @@ More details about ADE are available in Github pages<a href="http://openmainfram
 
 ## Other resources
 
-- [Presentation by James Caffrey at Marist ECC 2016 conference](ADE - finding the unusual in logs.ppt)
+- [Presentation by James Caffrey at Marist ECC 2016 conference](https://github.com/openmainframeproject/ade/wiki/ADE%20-%20finding%20the%20unusual%20in%20logs.ppt)
 
 _Made contain links to external web pages that are not maintained by ADE_
