@@ -49,7 +49,7 @@ The `ade.useSparkLogs` parameter can be toggled to indicate if we're using Spark
 
 Internally, spark log analysis is very similar to that of syslogs, with a few subtle changes. At the heart of it, we have a `SparklogLineParser` that parses a single Spark message from the log file. This uses regular expression matching to extract
 the timestamp, text, source, component and other relevant fields. This information is used by SparkLogParser to send data to
-SparklogMessageReader that process it and send it directly to the output stream.
+SparklogMessageReader that processes it and sends it directly to the output stream.
 
 
 ![Spark parsing](https://github.com/openmainframeproject-internship/ADE---Add-additional-log-support/blob/master/Documentation/images/ade-ext.png)
@@ -74,7 +74,7 @@ The script will perform the following steps:
 4. Use these trained model groups to analyze the analysis data
 
 If you're interested in invoking all the functions rather than calling a script, you'd need to use the 
-`controldb create`, `controldb upload`, `train all`, `analyze` commands. You can read more about the ade
+`controldb create`, `upload`, `train all`, `analyze` commands. You can read more about the ade
 command summary [here](https://openmainframeproject.github.io/ade/Command_Summary.html).
 
 
