@@ -56,7 +56,7 @@ SparklogMessageReader that processes it and sends it directly to the output stre
 
 ## Running the model
 
-The easiest way to run ade on spark data is to run the spark_analysis_comp_test.sh file (similar to running ade on syslogs). Prerequisites include: Java 8, Apache derby.
+The easiest way to run ade on spark data is to run the spark_analysis_comp_test.sh file (similar to running ade on syslogs) with suitable data to train and analyze. Prerequisites include: Java 8, Apache derby.
 Suppose we have derby and ade-1.0.4 installed in the home (`~`) directory. To run the test, execute the following statements:
 
 ```
